@@ -1,0 +1,7 @@
+Сперва поставьте джаву. 
+Команда: sudo dnf install --assumeyes java-17-openjdk-headless
+sudo dnf install java-17-openjdk-devel
+Скомпилируйте файл: javac MushroomVsMario.java
+Запустите файл:java -Dsun.java2d.opengl=true MushroomVsMario
+
+
