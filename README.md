@@ -100,6 +100,8 @@ bash
 javac MushroomVsMario.java
 java MushroomVsMario
 
+Либо: откройте папку с игрой в терминале, после поочерёдно вводите команды из файла Команды.txt в терминал
+ 
 
 ⚪ macOS
 Шаг 1. Проверьте, установлена ли Java
