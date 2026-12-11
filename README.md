@@ -99,6 +99,8 @@ java -jar MushroomVsMario.jar
 bash
 javac MushroomVsMario.java
 java MushroomVsMario
+
+
 ⚪ macOS
 Шаг 1. Проверьте, установлена ли Java
 Откройте Терминал (Программы → Утилиты → Терминал, или через поиск Spotlight).
